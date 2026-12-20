@@ -84,7 +84,7 @@ chore(ci): cache dependencies
 - Merge strategy: **squash and merge** only. Delete the branch after merging.
 
 ### 2.5 Review
-- An agent **does not approve or merge its own PR** unless the user explicitly authorises it.
+- Agents may squash-merge PRs within the assigned task, including their own, once required checks and reviews pass and blocking comments are resolved. No separate explanation or user confirmation is needed before each merge.
 - Review comments are addressed with new commits (no force-push during review, unless a rebase is requested).
 - Reviewers label findings as `blocking`, `suggestion` or `question`.
 
@@ -109,7 +109,7 @@ chore(ci): cache dependencies
 - Adding heavy dependencies without justifying it in the PR.
 - Modifying, skipping (`skip`, `xfail`) or deleting a test to make it pass.
 - Silencing a check (`--no-verify`, `# noqa`, `# type: ignore`) without justifying it in the PR.
-- Approving or merging your own PR.
+- Approving your own PR.
 - Modifying an accepted ADR (a new one that replaces it is created instead; the one-off translation in ADR 0003 is the only exception), or moving or deleting a tag.
 - Changing the version outside a release PR.
 - `git add -A` or `git add .` without first reviewing `git status` and `git diff`.
@@ -170,7 +170,7 @@ These rules do not depend on anyone remembering them: GitHub checks them on ever
 3. Implement in small, conventional commits.
 4. Run tests and lint.
 5. `git push -u origin HEAD && gh pr create --draft --fill` (with `Closes #<n>`).
-6. Complete the PR template, mark it *ready*, wait for review.
+6. Complete the PR template, mark it *ready*, and follow the merge rules in section 2.5.
 7. Report to the user: link to the PR, what was done, what is pending.
 
 ---
