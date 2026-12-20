@@ -1,6 +1,6 @@
 ## What changes
 
-<!-- Summary in 1-3 sentences. -->
+<!-- Summarize the change here. No separate pre-merge explanation or user confirmation is required. See AGENTS.md section 2.5 for checks and reviews. -->
 
 Closes #
 
